@@ -44,3 +44,37 @@ const artwork = computed(() => artworks.find((item) => item.slug === props.slug)
     <RouterLink class="text-link" :to="{ name: 'gallery' }">Vrátiť sa do galérie</RouterLink>
   </section>
 </template>
+
+<style scoped>
+.detail-layout { 
+  display: grid; grid-template-columns: 1fr .85fr; align-items: start; gap: 64px; 
+}
+.detail-image-wrap { 
+  background: #e8e2d8; 
+}
+.detail-image-wrap img, .detail-placeholder { 
+  width: 100%; max-height: 680px; aspect-ratio: 4 / 5; object-fit: cover; 
+}
+.detail-copy { 
+  padding-top: 28px; 
+}
+.detail-copy h1 { 
+  margin-bottom: 8px; font-size: clamp(38px, 5vw, 58px); 
+}
+.detail-artist { 
+  color: var(--muted); 
+}
+.artwork-meta { 
+  margin: 0; border-top: 1px solid var(--line); 
+}
+.artwork-meta div {
+  display: flex; justify-content: space-between; gap: 20px; padding: 14px 0;
+  border-bottom: 1px solid var(--line); font-size: 12px;
+}
+.artwork-meta dt { 
+  color: var(--muted); 
+}
+.artwork-meta dd { 
+  margin: 0; text-align: right; 
+  }
+</style>

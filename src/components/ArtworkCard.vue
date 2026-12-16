@@ -39,3 +39,32 @@ defineProps({
     </div>
   </article>
 </template>
+
+<style scoped>
+.artwork-card { 
+  position: relative; min-width: 0; 
+}
+.artwork-image-link { 
+  display: block; 
+}
+.artwork-image { 
+  width: 100%; aspect-ratio: 4 / 5; 
+  object-fit: cover; transition: transform .4s ease; 
+}
+.artwork-card:hover .artwork-image { 
+  transform: scale(1.035); 
+}
+.artwork-card .favorite-button { 
+  position: absolute; top: 13px; right: 13px; border: 0; 
+}
+.artwork-card-info { 
+  padding: 16px 2px 0; 
+}
+.artwork-card-info .eyebrow { 
+  margin-bottom: 7px; font-size: 9px; 
+}
+.artwork-card-info h3 { 
+  margin-bottom: 5px; font-family: 'Playfair Display', serif; 
+  font-size: 22px; font-weight: 500; 
+  }
+</style>

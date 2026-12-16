@@ -33,3 +33,31 @@ defineProps({
     </p>
   </article>
 </template>
+
+<style scoped>
+.artist-card { 
+  text-align: center; 
+}
+.artist-image, .artist-placeholder { 
+  width: 112px; height: 112px; 
+  margin: 0 auto 16px; border-radius: 50%; 
+  object-fit: cover; 
+}
+.artist-placeholder {
+  display: grid; place-items: center; background: #ded4c7; color: #746354;
+  font-family: 'Playfair Display', serif; font-size: 42px;
+}
+.artist-card h3 { 
+  margin-bottom: 5px; font-family: 'Playfair Display', serif; 
+  font-size: 21px; font-weight: 500; 
+  }
+.artist-card-link { 
+  display: block; 
+  }
+.artist-card-link h3 { 
+  transition: color .2s ease; 
+}
+.artist-card-link:hover h3 { 
+  color: var(--accent); 
+  }
+</style>

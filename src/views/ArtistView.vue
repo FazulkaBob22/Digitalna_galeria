@@ -27,7 +27,7 @@ const artistArtworks = computed(() =>
     <RouterLink class="back-link" :to="{ name: 'artists' }">← Späť na umelcov</RouterLink>
     <div class="artist-detail">
       <img v-if="artist.image" :src="assetUrl(artist.image)" :alt="artist.name" />
-      <div v-else class="artist-placeholder artist-detail-placeholder">
+      <div v-else class="artist-detail-placeholder">
         {{ artist.name.slice(0, 1) }}
       </div>
       <div>
@@ -44,10 +44,30 @@ const artistArtworks = computed(() =>
         :artwork="artwork"
       />
     </div>
-    <p v-else class="empty-state">Diela tohto autora budú doplnené.</p>
+    <p v-else class="empty-state">Diela tohto autora budú doplnené</p>
   </section>
   <section v-else class="empty-state">
     <h1>Umelec sa nenašiel</h1>
     <RouterLink class="text-link" :to="{ name: 'artists' }">Vrátiť sa na zoznam umelcov</RouterLink>
   </section>
 </template>
+
+<style scoped>
+.artist-detail { 
+  display: grid; grid-template-columns: 180px 1fr; 
+  align-items: center; gap: 34px; margin-bottom: 55px; 
+}
+.artist-detail > img, .artist-detail-placeholder { 
+  width: 180px; height: 180px; border-radius: 50%; object-fit: cover; 
+}
+.artist-detail-placeholder {
+  display: grid; place-items: center; background: #ded4c7; color: #746354;
+  font-family: 'Playfair Display', serif; font-size: 70px;
+}
+.artist-detail h1 { 
+  margin-bottom: 8px; font-size: clamp(38px, 5vw, 58px); 
+}
+.subheading { 
+  margin: 0 0 24px; font-size: 30px; 
+  }
+</style>

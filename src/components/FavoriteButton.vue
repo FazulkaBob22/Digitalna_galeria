@@ -20,3 +20,14 @@ function toggleFavorite(){
     <button class="favorite-button" type="button" :class="{ 'is-favorite': isFavorite}" 
     :aria-pressed="isFavorite" :aria-label="isFavorite ? 'Odobrať' : 'Pridať'" @click="toggleFavorite"> {{ isFavorite ? '♥' : '♡︎' }}</button>
 </template>
+
+<style scoped>
+.favorite-button {
+  display: inline-grid; place-items: center; width: 36px; height: 36px;
+  border: 1px solid var(--line); border-radius: 50%; background: rgba(247,245,240,.94);
+  color: #5e554d; font-size: 22px;
+}
+.favorite-button.is-favorite { 
+    color: #a6463d; 
+    }
+</style>

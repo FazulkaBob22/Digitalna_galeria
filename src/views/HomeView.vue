@@ -78,3 +78,48 @@ const featuredArtists = computed(() => artists.slice(0, 3))
     </section>
   </div>
 </template>
+<style scoped>
+.home-view { 
+  padding-bottom: 20px; 
+}
+
+.hero-section { 
+  padding: 90px 0 60px; text-align: center; 
+}
+.hero-content { 
+  max-width: 720px; margin: 0 auto; 
+}
+.hero-content h1 {
+  margin-bottom: 20px;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.1;
+}
+.hero-content p:not(.eyebrow) {
+  margin-bottom: 30px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+.hero-content .button {
+  background: var(--ink);
+  color: white;
+  transition: background .2s ease;
+}
+.hero-content .button:hover { 
+  background: var(--accent); 
+}
+
+.quote-section {
+  padding: 70px 0;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.quote-section h2 {
+  margin-bottom: 12px;
+  font-size: clamp(26px, 3.5vw, 38px);
+  font-style: italic;
+}
+.quote-section p { 
+  margin-bottom: 0; color: var(--muted); font-size: 14px; 
+  }
+</style>
