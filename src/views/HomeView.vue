@@ -14,12 +14,11 @@ const featuredArtists = computed(() => artists.slice(0, 3))
 
 <template>
   <div class="home-view">
-    <!-- Úvodná sekcia -->
     <section class="hero-section">
       <div class="hero-content">
         <p class="eyebrow">Vitajte v digitálnej galérii</p>
 
-        <h1>Umenie z celého sveta u vás</h1>
+        <h1>Umenie z celého sveta je pred Vašími očami</h1>
 
         <p>
           Objavujte umelecké diela, spoznávajte 
