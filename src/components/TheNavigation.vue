@@ -6,7 +6,7 @@ const favoritesStore = useFavoritesStore()
 </script>
 <template>
     <header class="site-header">
-        <nav class="nav container" aria-label="Hl nav">
+        <nav class="nav container" aria-label="Hlavná navigácia">
             <RouterLink class="brand" :to="{name: 'home'}">
                 <span class="brand-mark">D</span>
                 <span>Digitálna galéria</span>

@@ -18,7 +18,7 @@ function toggleFavorite(){
 </script>
 <template>
     <button class="favorite-button" type="button" :class="{ 'is-favorite': isFavorite}" 
-    :aria-pressed="isFavorite" :aria-label="isFavorite ? 'Odobrať' : 'Pridať'" @click="toggleFavorite"> {{ isFavorite ? '♥' : '♡︎' }}</button>
+    :aria-pressed="isFavorite" :aria-label="isFavorite ? 'Odobrať z obľubených' : 'Pridať do obľubených'" @click="toggleFavorite"> {{ isFavorite ? '♥' : '♡︎' }}</button>
 </template>
 
 <style scoped>

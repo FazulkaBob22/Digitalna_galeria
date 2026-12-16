@@ -82,7 +82,14 @@ const featuredArtists = computed(() => artists.slice(0, 3))
 .home-view { 
   padding-bottom: 20px; 
 }
-
+.section-block { 
+  padding: 34px 0 76px; 
+}
+.section-heading {
+  display: flex; align-items: end; justify-content: space-between;
+  gap: 24px; margin-bottom: 28px;
+}
+.section-heading h2 { margin-bottom: 0; font-size: clamp(34px, 4vw, 48px); }
 .hero-section { 
   padding: 90px 0 60px; text-align: center; 
 }

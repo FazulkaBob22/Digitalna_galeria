@@ -25,7 +25,7 @@ const filteredArtists = computed(() => {
 
 <template>
   <section class="page-heading">
-    <p class="eyebrow">Celosvetový umelci</p>
+    <p class="eyebrow">Celosvetoví umelci</p>
     <p class="page-intro">Spoznajte tvorcov a ich pohľad</p>
   </section>
   <div class="gallery-toolbar">
