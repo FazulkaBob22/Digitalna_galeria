@@ -16,7 +16,7 @@ const favoriteArtworks = computed(() =>
   <section class="page-heading">
     <p class="eyebrow">VAŠA OSOBNÁ ZBIERKA</p>
     <h1>Obľúbené</h1>
-    <p class="page-intro">Diela, ku ktorým sa chcete kedykoľvek vrátiť.</p>
+    <p class="page-intro">Diela, ktoré Vás naozaj oslovili</p>
   </section>
   <div v-if="favoriteArtworks.length" class="artwork-grid">
     <ArtworkCard
